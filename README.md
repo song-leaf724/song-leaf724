@@ -1,34 +1,67 @@
-# Leaf Song
+<div align="center">
 
-Undergraduate Student in Software Engineering at Xidian University.
+# Hi, I'm Leaf Song 👋
+
+**Software Engineering Student · AI Researcher-in-Training · Backend Developer**
+
+*Exploring how intelligent systems understand users, interfaces, and information.*
+
+</div>
+
+---
 
 ## About Me
 
-I am interested in large language models, recommender systems, generative recommendation, and intelligent agents.
+I am an undergraduate student in Software Engineering at **Xidian University**.
 
-Currently, I am exploring Semantic ID-based generative recommendation, contrastive learning, and GUI agents.
+My current work focuses on generative recommendation, Semantic IDs,
+contrastive learning, and intelligent agents. I am also interested in
+building reliable backend systems for real-world applications.
+
+> Code helps me build systems; literature helps me understand people.
 
 ## Research Interests
 
-- Large Language Models
-- Recommender Systems
 - Generative Recommendation
+- Recommender Systems
 - Semantic IDs
-- Contrastive Learning
-- GUI Agents
+- Contrastive and Self-Supervised Learning
+- Large Language Models
+- GUI and Mobile Agents
 - Retrieval-Augmented Generation
+- Agent Memory and Knowledge Management
+
+## Engineering Interests
+
+- Java Backend Development
+- Spring Boot, Redis, and MySQL
+- Distributed Systems and Message Queues
+- Model Training and Evaluation
+- Research Reproduction and Experimentation
+
+## Current Focus
+
+- Integrating inter-user contrastive learning into generative recommendation
+- Exploring Semantic ID representations for recommendation
+- Reproducing and extending GUI agent systems
+- Developing a local-service backend platform with Spring Boot
+
+## Tech Stack
+
+`Python` `Java` `PyTorch` `Spring Boot` `Redis` `MySQL`  
+`Git` `Docker` `Linux` `LaTeX`
+
+## Beyond Code
+
+- 🎸 Learning electric bass and exploring rock music
+- 📚 Reading modern literature and Latin American fiction
+- ⚽ Following football and tactical analysis
+- 🎵 Interested in the intersection of AI, music, and reading
 
 ## Education
 
 **Xidian University**  
 Software Engineering, Undergraduate Student
-
-## Projects
-
-- Generative recommendation based on Semantic IDs
-- Research on contrastive learning for recommender systems
-- Development and reproduction of GUI agent systems
-- Backend development with Spring Boot, Redis, and MySQL
 
 ## Contact
 
