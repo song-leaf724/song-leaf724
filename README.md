@@ -53,7 +53,7 @@ building reliable backend systems for real-world applications.
 
 ## Beyond Code
 
-- 🎸 Learning electric bass and exploring rock music
+- 🏮 Learning traditional Chinese culture and exploring its profound heritage.
 - 📚 Reading modern literature and Latin American fiction
 - ⚽ Following football and tactical analysis
 - 🎵 Interested in the intersection of AI, music, and reading
