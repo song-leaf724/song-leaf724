@@ -1,14 +1,4 @@
-<div align="center">
 
-# Hi, I'm Leaf Song 👋
-
-**Software Engineering Student · AI Researcher-in-Training · Backend Developer**
-
-*Exploring how intelligent systems understand users, interfaces, and information.*
-
-</div>
-
----
 <div align="center">
 
 # Hi, I'm Leaf Song 👋
